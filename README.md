@@ -1,2 +1,2 @@
 # floating_speed
-Test that compares floating points speeds
+Tests that compares floating point arithmetics speeds
